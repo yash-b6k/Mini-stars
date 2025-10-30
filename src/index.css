@@ -1,0 +1,36 @@
+
+body {
+  background: #000 !important;
+}
+
+.star-bg-root {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.star-bg-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+}
+
+.star-bg-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+  z-index: 1;
+}
+
+.star-bg-title {
+  text-align: center;
+  width: 100%;
+  color: #fff;
+}
